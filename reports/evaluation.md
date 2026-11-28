@@ -1,10 +1,10 @@
 # TI Agent evaluation
 
-Generated 2026-11-21T00:48:07+00:00. Excess returns are over the benchmark; intervals are 95% week-block bootstrap intervals. Protocol: docs/paper, section 8.
+Generated 2026-11-28T08:53:04+00:00. Excess returns are over the benchmark; intervals are 95% week-block bootstrap intervals. Protocol: docs/paper, section 8.
 
 ## Status
 
-- Weeks with views: **1** (40 views of the full system)
+- Weeks with views: **2** (80 views of the full system)
 - Weeks whose 1–3 month views have closed at 63 trading days: **0 of 12** needed for the primary analysis
 - Primary analysis: **not yet: results below are preliminary**
 
